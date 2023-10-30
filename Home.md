@@ -6,6 +6,10 @@ En la Wiki de React SAP Tools explicaré el funcionamiento de las aplicaciones q
 
 En la [página](https://github.com/irodrigob/react-sap-tools-vite/wiki/Transporte-de-ordenes) podéis encontrar el detalle de dicha herramienta
 
+## Traducciones
+
+En la [página](https://github.com/irodrigob/react-sap-tools-vite/wiki/Translate) podéis encontrar el detalle de dicha herramienta
+
 # Funcionalidad general
 
 ## Gestor de mensajes
